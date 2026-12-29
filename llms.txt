@@ -1,0 +1,22 @@
+# Chipi
+
+> A free to-do list app for students and young people. It shows you what to do next and sorts everything by two questions: is it important, is it urgent? Turkish and English. No ads, no account needed.
+
+Facts:
+- Focus holds up to five tasks. Other tasks wait in Plan (important, not urgent), Rush (urgent, not important) or Calm (neither).
+- Includes a calendar, tags, repeating tasks, reminders in the phone app, a 15/25/50-minute focus timer and CSV import and export.
+- "Reflect" asks about tasks that have been waiting: keep, edit or delete.
+- Chipi, a chick, takes one step along a road for every finished task. There are no streaks and no penalties.
+- The iPhone app comes first, Android after that.
+
+## Pages
+
+- [Home](https://karagultm.github.io/chipi/): what the app does, common questions
+- [Eisenhower matrix guide](https://karagultm.github.io/chipi/eisenhower-matrix): the method, student examples, printable PDF
+- [Focus timer](https://karagultm.github.io/chipi/focus-timer): free online study timer
+
+## Turkish
+
+- [Ana sayfa](https://karagultm.github.io/chipi/tr/)
+- [Eisenhower matrisi](https://karagultm.github.io/chipi/tr/eisenhower-matrisi)
+- [Ders çalışma sayacı](https://karagultm.github.io/chipi/tr/ders-calisma-sayaci)

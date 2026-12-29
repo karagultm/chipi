@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://karagultm.github.io/chipi/sitemap.xml

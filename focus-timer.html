@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Focus Timer Online: 25-Minute Study Timer with Breaks</title>
+<meta name="description" content="A free online study timer with Chipi the chick. Pick 15, 25 or 50 minutes, get a five-minute break. Black screen option, no sign-up, no ads.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FDFBF7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171412" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/chipi/favicon.ico" sizes="32x32">
+<link rel="icon" href="/chipi/assets/icon-192.png?v=97c32340" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/chipi/assets/apple-touch-icon.png?v=6ecbb75b">
+<link rel="preload" href="/chipi/assets/oswald-700.woff?v=3a841cd1" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/chipi/style.css?v=a9a93fd8">
+<meta property="og:site_name" content="Chipi">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Focus Timer Online: 25-Minute Study Timer with Breaks">
+<meta property="og:description" content="A free online study timer with Chipi the chick. Pick 15, 25 or 50 minutes, get a five-minute break. Black screen option, no sign-up, no ads.">
+<meta property="og:url" content="https://karagultm.github.io/chipi/focus-timer">
+<meta property="og:image" content="https://karagultm.github.io/chipi/assets/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chipi the chick on a country road next to the to-do list">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Focus Timer Online: 25-Minute Study Timer with Breaks">
+<meta name="twitter:description" content="A free online study timer with Chipi the chick. Pick 15, 25 or 50 minutes, get a five-minute break. Black screen option, no sign-up, no ads.">
+<meta name="twitter:image" content="https://karagultm.github.io/chipi/assets/og-en.png">
+<link rel="canonical" href="https://karagultm.github.io/chipi/focus-timer">
+<link rel="alternate" hreflang="en" href="https://karagultm.github.io/chipi/focus-timer">
+<link rel="alternate" hreflang="tr" href="https://karagultm.github.io/chipi/tr/ders-calisma-sayaci">
+<link rel="alternate" hreflang="x-default" href="https://karagultm.github.io/chipi/focus-timer">
+<script src="/chipi/timer.js?v=4e3ac3fb" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Chipi", "item": "https://karagultm.github.io/chipi/"}, {"@type": "ListItem", "position": 2, "name": "Focus timer", "item": "https://karagultm.github.io/chipi/focus-timer"}]}, {"@type": "WebApplication", "name": "Focus timer", "description": "A free online study timer with Chipi the chick. Pick 15, 25 or 50 minutes, get a five-minute break. Black screen option, no sign-up, no ads.", "url": "https://karagultm.github.io/chipi/focus-timer", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}]}</script>
+</head>
+<body class="page-timer">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="/chipi/"><img src="/chipi/assets/icon-192.png?v=97c32340" width="40" height="40" alt=""><span>Chipi</span></a>
+  <nav aria-label="Main">
+    <a href="/chipi/eisenhower-matrix">Eisenhower matrix</a>
+    <a href="/chipi/focus-timer">Focus timer</a>
+    <a href="/chipi/tr/ders-calisma-sayaci" hreflang="tr" lang="tr">Türkçe</a>
+  </nav>
+</header>
+<main id="main">
+<section class="timer" id="timer" data-ready="Pick a length and start" data-focus="Focus" data-break="Break" data-over="Time is up. Take five minutes." data-rest="Break is over. Another round?" data-start="Start" data-pause="Pause" data-resume="Resume">
+  <h1>Focus timer</h1>
+  <label class="timer-task"><span class="sr">What are you working on?</span><input type="text" maxlength="80" autocomplete="off" placeholder="What are you working on?"></label>
+  <div class="timer-chipi" aria-hidden="true">
+    <img data-pose="ready" src="/chipi/assets/chipi-focus.webp?v=efaefa28" width="320" height="320" alt="">
+    <img data-pose="focus" src="/chipi/assets/chipi-deep.webp?v=7140ed43" width="320" height="320" alt="" hidden>
+    <img data-pose="break" src="/chipi/assets/chipi-sleepy.webp?v=00c9bd3a" width="320" height="320" alt="" hidden>
+  </div>
+  <p class="clock" role="timer" aria-live="off">25:00</p>
+  <p class="timer-state" role="status">Pick a length and start</p>
+  <div class="track" aria-hidden="true"><i></i></div>
+  <fieldset class="lengths">
+    <legend class="sr">Length</legend>
+    <label><input type="radio" name="minutes" value="15"><span>15 min</span></label>
+    <label><input type="radio" name="minutes" value="25" checked><span>25 min</span></label>
+    <label><input type="radio" name="minutes" value="50"><span>50 min</span></label>
+  </fieldset>
+  <div class="buttons">
+    <button class="btn btn-main" type="button" data-do="toggle">Start</button>
+    <button class="btn" type="button" data-do="reset">Reset</button>
+  </div>
+  <div class="timer-opts">
+    <label><input type="checkbox" data-opt="sound" checked> Sound at the end</label>
+    <label><input type="checkbox" data-opt="black"> Black screen</label>
+  </div>
+  <noscript><p>The timer needs JavaScript. The rest of this page works without it.</p></noscript>
+</section>
+<article class="prose">
+<h2>How to study with it</h2>
+<ol>
+  <li>Write one task in the box. One, and small enough to describe in a few words.</li>
+  <li>Pick a length and press start. Put the phone face down or in another room.</li>
+  <li>When the timer rings, stop, even in the middle of a sentence. It makes starting again easier.</li>
+  <li>Take the five-minute break away from the screen.</li>
+</ol>
+<h2>15, 25 or 50 minutes?</h2>
+<p><strong>15</strong> is for the task you keep avoiding. It is short enough that saying no feels silly.</p>
+<p><strong>25</strong> is the classic pomodoro length, with a five-minute break. Good for homework, flashcards and reading.</p>
+<p><strong>50</strong> suits work that takes a while to get into, such as essays, problem sets and mock exams.</p>
+<p>These are habits, not science you have to obey. If you are still going strong when it rings, use the longer one next time.</p>
+<h2>Good to know</h2>
+<p>The timer keeps the right time in a background tab, and the tab title shows what is left. Keep the page open: if you close it, the timer stops. What you type here stays in your browser and is not sent anywhere.</p>
+<p>“Black screen” turns the page dark and dim, which is easier on the eyes at night and saves battery on OLED screens.</p>
+<h2>Not sure what to work on?</h2>
+<p>Sort your list first. The <a href="/chipi/eisenhower-matrix">Eisenhower matrix guide</a> shows how to find the task that matters in ten minutes. Or let <a href="/chipi/">Chipi</a> do it: it is a to-do list that shows you what to do next, with this same timer inside.</p>
+<div class="buttons"><span class="btn btn-soon"><b>App Store</b> <span>coming soon</span></span><span class="btn btn-soon"><b>Google Play</b> <span>coming soon</span></span></div>
+</article>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-name">Chipi</p>
+    <nav aria-label="Footer">
+      <a href="/chipi/eisenhower-matrix">Eisenhower matrix</a>
+      <a href="/chipi/focus-timer">Focus timer</a>
+    </nav>
+    <p class="foot-note">This site uses no cookies and no trackers.</p>
+  </div>
+</footer>
+</body>
+</html>

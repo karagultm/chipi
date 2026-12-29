@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chipi: Yapılacaklar Listesi ve Planlama Uygulaması</title>
+<meta name="description" content="Nereden başlayacağını gösteren ücretsiz to do list uygulaması. Öncelik, takvim ve odak sayacı bir arada. Reklam yok, üyelik şart değil.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FDFBF7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171412" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/chipi/favicon.ico" sizes="32x32">
+<link rel="icon" href="/chipi/assets/icon-192.png?v=97c32340" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/chipi/assets/apple-touch-icon.png?v=6ecbb75b">
+<link rel="preload" href="/chipi/assets/oswald-700.woff?v=3a841cd1" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/chipi/style.css?v=a9a93fd8">
+<meta property="og:site_name" content="Chipi">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chipi: Yapılacaklar Listesi ve Planlama Uygulaması">
+<meta property="og:description" content="Nereden başlayacağını gösteren ücretsiz to do list uygulaması. Öncelik, takvim ve odak sayacı bir arada. Reklam yok, üyelik şart değil.">
+<meta property="og:url" content="https://karagultm.github.io/chipi/tr/">
+<meta property="og:image" content="https://karagultm.github.io/chipi/assets/og-tr.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Civciv Chipi köy yolunda, yanında yapılacaklar listesi">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chipi: Yapılacaklar Listesi ve Planlama Uygulaması">
+<meta name="twitter:description" content="Nereden başlayacağını gösteren ücretsiz to do list uygulaması. Öncelik, takvim ve odak sayacı bir arada. Reklam yok, üyelik şart değil.">
+<meta name="twitter:image" content="https://karagultm.github.io/chipi/assets/og-tr.png">
+<link rel="canonical" href="https://karagultm.github.io/chipi/tr/">
+<link rel="alternate" hreflang="en" href="https://karagultm.github.io/chipi/">
+<link rel="alternate" hreflang="tr" href="https://karagultm.github.io/chipi/tr/">
+<link rel="alternate" hreflang="x-default" href="https://karagultm.github.io/chipi/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://karagultm.github.io/chipi/#site", "name": "Chipi", "url": "https://karagultm.github.io/chipi/", "inLanguage": ["en", "tr"]}, {"@type": "FAQPage", "inLanguage": "tr", "mainEntity": [{"@type": "Question", "name": "Chipi ücretsiz mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Bu sürüm ücretsiz. Reklam yok, satın alınacak bir şey de yok."}}, {"@type": "Question", "name": "Üye olmam gerekiyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. “Misafir olarak devam et”i seçip başlayabilirsin. O zaman görevlerin yalnızca o cihazda kalır. İkinci bir cihazda da görmek istersen sonradan hesap açarsın."}}, {"@type": "Question", "name": "Hangi cihazlarda çalışıyor?", "acceptedAnswer": {"@type": "Answer", "text": "Önce iPhone uygulaması geliyor, ardından Android."}}, {"@type": "Question", "name": "İnternetsiz çalışıyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. İnternet yokken eklediklerin cihazına kaydedilir. Hesabın varsa bağlantı gelince eşitlenir."}}, {"@type": "Question", "name": "Bu bir Eisenhower matrisi uygulaması mı?", "acceptedAnswer": {"@type": "Answer", "text": "Aynı mantıkla çalışır ama tablo göstermez. Bir işi önemli, acil, ikisi birden ya da hiçbiri diye işaretlersin; iş Odak, Plan, Acele ya da Sakin bölümüne gider."}}, {"@type": "Question", "name": "Chipi kim?", "acceptedAnswer": {"@type": "Answer", "text": "Chipi, uygulamada yaşayan civciv. Bitirdiğin her işte yolda bir adım ilerler, uzun süredir bekleyen işleri de ara sıra sorar."}}, {"@type": "Question", "name": "Başka uygulamadan görevlerimi taşıyabilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "CSV dosyası içe aktarabilirsin; Todoist'ten aldığın dosya da olur. Kendi görevlerini de istediğin zaman CSV olarak dışa aktarırsın."}}]}]}</script>
+</head>
+<body class="page-home">
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="top">
+  <a class="brand" href="/chipi/tr/"><img src="/chipi/assets/icon-192.png?v=97c32340" width="40" height="40" alt=""><span>Chipi</span></a>
+  <nav aria-label="Ana menü">
+    <a href="/chipi/tr/eisenhower-matrisi">Eisenhower matrisi</a>
+    <a href="/chipi/tr/ders-calisma-sayaci">Ders sayacı</a>
+    <a href="/chipi/" hreflang="en" lang="en">English</a>
+  </nav>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-text">
+    <h1>Doğru işe odaklan, Chipi'yi ilerlet.</h1>
+    <p>Aklındaki bütün işleri yaz. Chipi sıradakileri önüne getirir, kalanları bekletir. Bitirdiğin her iş onu da yolunda bir adım ilerletir.</p>
+    <div class="buttons"><span class="btn btn-soon"><b>App Store</b> <span>yakında</span></span><span class="btn btn-soon"><b>Google Play</b> <span>yakında</span></span></div>
+    <p class="small">Ücretsiz. Reklam yok. Üye olman gerekmiyor.</p>
+  </div>
+  <div class="scene">
+    <picture>
+      <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="/chipi/assets/hero-dark-small.webp?v=97b286cf" width="780" height="669">
+      <source media="(prefers-color-scheme: dark)" srcset="/chipi/assets/hero-dark.webp?v=f8b0ccb1">
+      <source media="(max-width: 760px)" srcset="/chipi/assets/hero-light-small.webp?v=7622dcb7" width="780" height="669">
+      <img class="land" src="/chipi/assets/hero-light.webp?v=baf25572" width="1920" height="560" alt="" fetchpriority="high">
+    </picture>
+    <div class="phone hero-phone"><picture><source srcset="/chipi/assets/focus-tr-dark.webp?v=b248e1a3" media="(prefers-color-scheme: dark)"><img src="/chipi/assets/focus-tr-light.webp?v=92518f7a" width="640" height="1326" fetchpriority="high" alt="Odak ekranı: çiftlik yolunda Chipi, altında bugünün dört işi ve bir boş yer"></picture></div>
+    <div class="walker" aria-hidden="true">
+      <img class="pose-walk" src="/chipi/assets/chipi-walk.webp?v=8e969743" width="320" height="320" alt="">
+      <img class="pose-wave" src="/chipi/assets/chipi-wave.webp?v=8413dbf1" width="320" height="320" alt="">
+    </div>
+  </div>
+</section>
+
+<section class="wrap sorter" aria-labelledby="sorter-h">
+  <div>
+    <h2 id="sorter-h">Bu işin yeri neresi?</h2>
+    <p>İki soru yetiyor. Bu iş önemli mi? Acil mi? Chipi onu doğru listeye koyar, kırk işi elle sıralamakla uğraşmazsın.</p>
+    <p><a href="/chipi/tr/eisenhower-matrisi">Eisenhower matrisi nasıl çalışır?</a></p>
+  </div>
+  <form class="sort-box">
+    <p class="task"><i></i>Fizik ödevini teslim et</p>
+    <fieldset>
+      <legend class="sr">Dene: bu iş önemli mi, acil mi, ikisi de mi, hiçbiri mi?</legend>
+      <label class="tog tog-imp"><input type="checkbox" id="imp" checked><span>Önemli</span></label>
+      <label class="tog tog-urg"><input type="checkbox" id="urg" checked><span>Acil</span></label>
+    </fieldset>
+    <div class="landing">
+      <p class="bin bin-focus"><img src="/chipi/assets/chipi-wave.webp?v=8413dbf1" width="320" height="320" alt="" loading="lazy"><b>Odak</b><span>Önemli ve acil: hemen yap.</span></p>
+      <p class="bin bin-plan"><img src="/chipi/assets/chipi-note.webp?v=35d8f8c4" width="320" height="320" alt="" loading="lazy"><b>Plan</b><span>Önemli, acil değil: planla.</span></p>
+      <p class="bin bin-rush"><img src="/chipi/assets/chipi-urgent.webp?v=e318305a" width="320" height="320" alt="" loading="lazy"><b>Acele</b><span>Acil, önemli değil: hızlıca hallet.</span></p>
+      <p class="bin bin-calm"><img src="/chipi/assets/chipi-sleepy.webp?v=00c9bd3a" width="320" height="320" alt="" loading="lazy"><b>Sakin</b><span>İkisi de değil: gerekli mi?</span></p>
+    </div>
+  </form>
+</section>
+
+<section class="wrap split">
+  <div class="phone"><picture><source srcset="/chipi/assets/plan-tr-dark.webp?v=e3ed5b48" media="(prefers-color-scheme: dark)"><img src="/chipi/assets/plan-tr-light.webp?v=7aa2be01" width="640" height="1326" loading="lazy" decoding="async" alt="Plan ekranı: işler Plan ve Acele başlıkları altında"></picture></div>
+  <div>
+    <h2>Şimdi için beş yer, gerisi için ayrı bir köşe</h2>
+    <p>Odak'ta beş iş durur. Birini bitirince sıradaki onun yerine geçer. Gece yarısı hiçbir şey sıfırlanmaz; bitiremediğin iş sabah hâlâ oradadır.</p>
+    <p>Diğer işler Plan, Acele ve Sakin'de bekler. İstersen onlara bir gün ver, hazır olunca birini kaydırıp Odak'a al ya da hiç dokunma. Arkandan bağırmazlar.</p>
+  </div>
+</section>
+
+<section class="wrap pair">
+  <div class="card card-mint">
+    <h2>Chipi eski işleri sorar</h2>
+    <p>Günlerdir bekleyen bir iş tek soruyla karşına gelir: kalsın mı? Tut, değiştir ya da sil. Her “kalsın” dediğinde Chipi bir dahaki sefere daha uzun bekler.</p>
+    <div class="phone phone-cut"><picture><source srcset="/chipi/assets/reflect-tr-dark.webp?v=7e79b6b5" media="(prefers-color-scheme: dark)"><img src="/chipi/assets/reflect-tr-light.webp?v=91bd79a4" width="640" height="1326" loading="lazy" decoding="async" alt="Reflect ekranı: Chipi, Portfolyoyu güncelle işi kalsın mı diye soruyor"></picture></div>
+  </div>
+  <div class="card card-amber">
+    <h2>Tek iş için odak sayacı</h2>
+    <p>15, 25 ya da 50 dakika seç, telefonu bırak. Ardından beş dakika mola gelir. iPhone'da geri sayım kilit ekranında da görünür. <a href="/chipi/tr/ders-calisma-sayaci">Sayacı burada dene</a>.</p>
+    <div class="phone phone-cut"><picture><source srcset="/chipi/assets/timer-tr-dark.webp?v=2c307740" media="(prefers-color-scheme: dark)"><img src="/chipi/assets/timer-tr-light.webp?v=1c7ea5d4" width="640" height="1326" loading="lazy" decoding="async" alt="Odak sayacı 18:42&#x27;de, Chipi kafa bandıyla"></picture></div>
+  </div>
+</section>
+
+
+<section class="wrap split split-flip">
+  <div class="phone"><picture><source srcset="/chipi/assets/calendar-tr-dark.webp?v=43288235" media="(prefers-color-scheme: dark)"><img src="/chipi/assets/calendar-tr-light.webp?v=da5af3ff" width="640" height="1326" loading="lazy" decoding="async" alt="Her günün işlerini ve etkinliklerini gösteren aylık takvim"></picture></div>
+  <div>
+    <h2>İçinde başka neler var?</h2>
+    <dl class="more">
+      <dt>Takvim</dt><dd>İşler ve etkinlikler tek aylık görünümde. Telefon uygulaması kullandığın takvimi de gösterebilir, onu hiç değiştirmez.</dd>
+      <dt>Etiketler</dt><dd>Klasör yok. İşe Okul ya da Sağlık etiketi ver, sonra etiketi açıp altındakilerin hepsini gör.</dd>
+      <dt>Tekrar ve hatırlatıcı</dt><dd>Her gün, her hafta, her ay ya da kendi düzenin. Gerekirse birden fazla hatırlatıcı.</dd>
+      <dt>Kapsül modu</dt><dd>Sınav haftası mı? Tarihleri ve önemli etiketleri seç. Gerisi geri çekilir, acil işler yine görünür.</dd>
+      <dt>Biraz yaptım</dt><dd>Büyük bir işin yarısını mı yaptın? Söyle yeter. O kısım bitenlere yazılır, kalanı listende durur.</dd>
+      <dt lang="en">Widget'lar</dt><dd>Sıradaki işlerin telefonunun ana ekranında.</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="road" aria-labelledby="road-h">
+  <div class="wrap">
+    <h2 id="road-h">Biten her iş bir adım</h2>
+    <p>Sen çalışırken Chipi yürür. 120 işin sonunda çiftlik ormana, sonra sahile döner; yolun sonu uzay. Kaybedecek bir serin yok. Bir hafta ara verirsen Chipi sen dönene kadar uyuklar.</p>
+  </div>
+  <ol class="worlds" tabindex="0" aria-label="Chipi'nin yolundaki altı yer">
+    <li><img src="/chipi/assets/world-farm.webp?v=81479b34" width="560" height="356" alt="Çiftlikte saman balyaları" loading="lazy"><span>Çiftlik</span></li>
+    <li><img src="/chipi/assets/world-forest.webp?v=05c5e379" width="560" height="356" alt="Ormanda kırmızı mantarlar" loading="lazy"><span>Orman</span></li>
+    <li><img src="/chipi/assets/world-beach.webp?v=bbd49171" width="560" height="356" alt="Sahilde kumdan kale" loading="lazy"><span>Sahil</span></li>
+    <li><img src="/chipi/assets/world-snow.webp?v=bf84960a" width="560" height="356" alt="Karlı dağda kardan adam" loading="lazy"><span>Karlı Dağ</span></li>
+    <li><img src="/chipi/assets/world-city.webp?v=0ae21be3" width="560" height="356" alt="Gece şehirde simit arabası" loading="lazy"><span>Gece Şehri</span></li>
+    <li><img src="/chipi/assets/world-space.webp?v=2523d383" width="560" height="356" alt="Ay'da Chipi'nin bayrağı" loading="lazy"><span>Uzay</span></li>
+  </ol>
+</section>
+
+<section class="wrap faq" aria-labelledby="faq-h">
+  <h2 id="faq-h">Sorular</h2>
+  <div>
+<details><summary>Chipi ücretsiz mi?</summary><p>Evet. Bu sürüm ücretsiz. Reklam yok, satın alınacak bir şey de yok.</p></details>
+<details><summary>Üye olmam gerekiyor mu?</summary><p>Hayır. “Misafir olarak devam et”i seçip başlayabilirsin. O zaman görevlerin yalnızca o cihazda kalır. İkinci bir cihazda da görmek istersen sonradan hesap açarsın.</p></details>
+<details><summary>Hangi cihazlarda çalışıyor?</summary><p>Önce iPhone uygulaması geliyor, ardından Android.</p></details>
+<details><summary>İnternetsiz çalışıyor mu?</summary><p>Evet. İnternet yokken eklediklerin cihazına kaydedilir. Hesabın varsa bağlantı gelince eşitlenir.</p></details>
+<details><summary>Bu bir Eisenhower matrisi uygulaması mı?</summary><p>Aynı mantıkla çalışır ama tablo göstermez. Bir işi önemli, acil, ikisi birden ya da hiçbiri diye işaretlersin; iş Odak, Plan, Acele ya da Sakin bölümüne gider.</p></details>
+<details><summary>Chipi kim?</summary><p>Chipi, uygulamada yaşayan civciv. Bitirdiğin her işte yolda bir adım ilerler, uzun süredir bekleyen işleri de ara sıra sorar.</p></details>
+<details><summary>Başka uygulamadan görevlerimi taşıyabilir miyim?</summary><p>CSV dosyası içe aktarabilirsin; Todoist&#x27;ten aldığın dosya da olur. Kendi görevlerini de istediğin zaman CSV olarak dışa aktarırsın.</p></details>
+  </div>
+</section>
+
+<section class="end">
+  <div class="wrap">
+    <h2>Önemli olan ilerlesin.</h2>
+    <div class="buttons"><span class="btn btn-soon"><b>App Store</b> <span>yakında</span></span><span class="btn btn-soon"><b>Google Play</b> <span>yakında</span></span></div>
+  </div>
+  <div class="scene">
+    <picture>
+      <source media="(max-width: 760px)" srcset="/chipi/assets/end-small.webp?v=bae8416e" width="780" height="669">
+      <img class="land" src="/chipi/assets/end.webp?v=a7401d25" width="1920" height="560" alt="" loading="lazy">
+    </picture>
+    <div class="walker" aria-hidden="true"><img src="/chipi/assets/chipi-celebrate.webp?v=df2d87e3" width="320" height="320" alt="" loading="lazy"></div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-name">Chipi</p>
+    <nav aria-label="Alt menü">
+      <a href="/chipi/tr/eisenhower-matrisi">Eisenhower matrisi</a>
+      <a href="/chipi/tr/ders-calisma-sayaci">Ders sayacı</a>
+    </nav>
+    <p class="foot-note">Bu sitede çerez ve izleyici yok.</p>
+  </div>
+</footer>
+</body>
+</html>
