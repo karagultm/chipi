@@ -12,7 +12,7 @@
 <link rel="icon" href="/chipi/assets/icon-192.png?v=97c32340" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/chipi/assets/apple-touch-icon.png?v=6ecbb75b">
 <link rel="preload" href="/chipi/assets/oswald-700.woff?v=3a841cd1" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/chipi/style.css?v=a9a93fd8">
+<link rel="stylesheet" href="/chipi/style.css?v=1942b11e">
 <meta property="og:site_name" content="Chipi">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Chipi: To-Do List App and Planner for Students">
@@ -32,7 +32,8 @@
 <link rel="alternate" hreflang="en" href="https://karagultm.github.io/chipi/">
 <link rel="alternate" hreflang="tr" href="https://karagultm.github.io/chipi/tr/">
 <link rel="alternate" hreflang="x-default" href="https://karagultm.github.io/chipi/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://karagultm.github.io/chipi/#site", "name": "Chipi", "url": "https://karagultm.github.io/chipi/", "inLanguage": ["en", "tr"]}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Is Chipi free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. This version is free. It has no ads and nothing to buy."}}, {"@type": "Question", "name": "Do I need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. Choose “Continue as guest” and start. Your tasks then stay on that device only. Make an account later if you want them on a second device."}}, {"@type": "Question", "name": "Which devices does it run on?", "acceptedAnswer": {"@type": "Answer", "text": "The iPhone app comes first, Android after that."}}, {"@type": "Question", "name": "Does it work without internet?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. What you add offline is saved on your device. If you have an account, it syncs when you are back online."}}, {"@type": "Question", "name": "Is this an Eisenhower matrix app?", "acceptedAnswer": {"@type": "Answer", "text": "It works like one without the grid. You mark a task as important, urgent, both or neither, and it lands in Focus, Plan, Rush or Calm."}}, {"@type": "Question", "name": "Who is Chipi?", "acceptedAnswer": {"@type": "Answer", "text": "Chipi is the chick who lives in the app. Chipi moves one step along the road for every task you finish, and now and then asks about tasks that have been waiting for a while."}}, {"@type": "Question", "name": "Can I bring tasks from another app?", "acceptedAnswer": {"@type": "Answer", "text": "You can import a CSV file, including one exported from Todoist. You can also export your tasks as CSV whenever you like."}}]}]}</script>
+<script src="/chipi/home.js?v=f781d38f" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://karagultm.github.io/chipi/#site", "name": "Chipi", "url": "https://karagultm.github.io/chipi/", "inLanguage": ["en", "tr"]}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Is Chipi free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. This version is free. It has no ads and nothing to buy."}}, {"@type": "Question", "name": "Do I need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. Choose “Continue as guest” and start. Your tasks then stay on that device only. Make an account later if you want them on a second device."}}, {"@type": "Question", "name": "Which devices does it run on?", "acceptedAnswer": {"@type": "Answer", "text": "The iPhone app comes first, Android after that."}}, {"@type": "Question", "name": "Does it work without internet?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. What you add offline is saved on your device. If you have an account, it syncs when you are back online."}}, {"@type": "Question", "name": "Is this an Eisenhower matrix app?", "acceptedAnswer": {"@type": "Answer", "text": "It works like one without the grid. You mark a task Important, Rush, both or neither, and it lands in Focus, Plan, Rush or Calm."}}, {"@type": "Question", "name": "Who is Chipi?", "acceptedAnswer": {"@type": "Answer", "text": "Chipi is the chick who lives in the app. Chipi moves one step along the road for every task you finish, and now and then asks about tasks that have been waiting for a while."}}, {"@type": "Question", "name": "Can I bring tasks from another app?", "acceptedAnswer": {"@type": "Answer", "text": "You can import a CSV file, including one exported from Todoist. You can also export your tasks as CSV whenever you like."}}]}]}</script>
 </head>
 <body class="page-home">
 <a class="skip" href="#main">Skip to content</a>
@@ -45,63 +46,83 @@
   </nav>
 </header>
 <main id="main">
-<section class="hero">
-  <div class="wrap hero-text">
-    <h1>Focus on what matters. Help Chipi move forward.</h1>
-    <p>Write down everything you have to do. Chipi puts what's next in front of you and keeps the rest waiting. Every task you finish moves Chipi one step along the road.</p>
-    <div class="buttons"><span class="btn btn-soon"><b>App Store</b> <span>coming soon</span></span><span class="btn btn-soon"><b>Google Play</b> <span>coming soon</span></span></div>
-    <p class="small">Free. No ads. No account needed.</p>
-  </div>
-  <div class="scene">
+<section class="hero" data-world="0" data-says="Finish one and I'll walk.|We made it to the forest!|We made it to the beach!|We made it to the mountain!|We made it to the city!|We made it to space!" data-places="Farm|Forest|Beach|Snowy Mountain|Night City|Space">
+  <div class="lands" aria-hidden="true">
     <picture>
-      <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="/chipi/assets/hero-dark-small.webp?v=97b286cf" width="780" height="669">
       <source media="(prefers-color-scheme: dark)" srcset="/chipi/assets/hero-dark.webp?v=f8b0ccb1">
-      <source media="(max-width: 760px)" srcset="/chipi/assets/hero-light-small.webp?v=7622dcb7" width="780" height="669">
-      <img class="land" src="/chipi/assets/hero-light.webp?v=baf25572" width="1920" height="560" alt="" fetchpriority="high">
+      <img class="on" src="/chipi/assets/hero-light.webp?v=baf25572" width="1920" height="560" alt="" fetchpriority="high">
     </picture>
-    <div class="phone hero-phone"><picture><source srcset="/chipi/assets/focus-en-dark.webp?v=9df42247" media="(prefers-color-scheme: dark)"><img src="/chipi/assets/focus-en-light.webp?v=46efc0ba" width="640" height="1326" fetchpriority="high" alt="The Focus screen: Chipi on a farm road above four tasks for today and one empty slot"></picture></div>
-    <div class="walker" aria-hidden="true">
-      <img class="pose-walk" src="/chipi/assets/chipi-walk.webp?v=8e969743" width="320" height="320" alt="">
-      <img class="pose-wave" src="/chipi/assets/chipi-wave.webp?v=8413dbf1" width="320" height="320" alt="">
+    <img data-src="/chipi/assets/scene-forest.webp?v=cbce9c9e" width="1920" height="560" alt="">
+    <img data-src="/chipi/assets/scene-beach.webp?v=464f146f" width="1920" height="560" alt="">
+    <img data-src="/chipi/assets/scene-snow.webp?v=8a162320" width="1920" height="560" alt="">
+    <img data-src="/chipi/assets/scene-city.webp?v=e5abd2a9" width="1920" height="560" alt="">
+    <img data-src="/chipi/assets/end.webp?v=a7401d25" width="1920" height="560" alt="">
+  </div>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1>Focus on what matters. Help Chipi move forward.</h1>
+      <p>Write down everything you have to do. Chipi puts what's next in front of you and keeps the rest waiting.</p>
+      <div class="hero-go"><a class="btn btn-main" href="/chipi/focus-timer">Try the focus timer</a><p class="small">Free. No ads. No account needed.</p></div>
+      <div class="buttons"><span class="btn btn-soon"><b>App Store</b> <span>coming soon</span></span><span class="btn btn-soon"><b>Google Play</b> <span>coming soon</span></span></div>
     </div>
+    <form class="today" autocomplete="off">
+      <h2>Focus</h2>
+      <p>Tick one off and Chipi walks. Sped up for this page.</p>
+      <ul>
+      <li><label><input type="checkbox" autocomplete="off"><i aria-hidden="true"></i><span>Hand in physics homework</span><small>School</small></label></li>
+      <li><label><input type="checkbox" autocomplete="off"><i aria-hidden="true"></i><span>Send internship application</span><small>Work</small></label></li>
+      <li><label><input type="checkbox" autocomplete="off"><i aria-hidden="true"></i><span>Book dentist appointment</span><small>Health</small></label></li>
+      <li><label><input type="checkbox" autocomplete="off"><i aria-hidden="true"></i><span>Call grandma</span><small>Home</small></label></li>
+      <li><label><input type="checkbox" autocomplete="off"><i aria-hidden="true"></i><span>Run 5K</span><small>Health</small></label></li>
+      </ul>
+      <div class="today-foot"><span class="today-place">Farm</span><button type="reset" hidden>Start over</button></div>
+    </form>
+  </div>
+  <div class="walker">
+    <p class="says" role="status">Finish one and I'll walk.</p>
+    <picture class="pose-wave"><source media="(prefers-reduced-motion: reduce)" srcset="/chipi/assets/chipi-wave.webp?v=b694b8db"><img src="/chipi/assets/chipi-wave-moving.webp?v=482cc4c7" width="320" height="320" alt=""></picture>
+    <picture class="pose-walk"><source media="(prefers-reduced-motion: reduce)" data-srcset="/chipi/assets/chipi-walk.webp?v=0589a539"><img data-src="/chipi/assets/chipi-walk-moving.webp?v=13094232" width="320" height="320" alt=""></picture>
   </div>
 </section>
 
-<section class="wrap sorter" aria-labelledby="sorter-h">
-  <div>
-    <h2 id="sorter-h">Where does it go?</h2>
-    <p>Two questions decide it. Is the task important? Is it urgent? Chipi puts it in the right list, so you never have to rank forty things by hand.</p>
-    <p><a href="/chipi/eisenhower-matrix">How the Eisenhower matrix works</a></p>
-  </div>
-  <form class="sort-box">
-    <p class="task"><i></i>Hand in physics homework</p>
-    <fieldset>
-      <legend class="sr">Try it: is this task important, urgent, both or neither?</legend>
-      <label class="tog tog-imp"><input type="checkbox" id="imp" checked><span>Important</span></label>
-      <label class="tog tog-urg"><input type="checkbox" id="urg" checked><span>Urgent</span></label>
-    </fieldset>
-    <div class="landing">
-      <p class="bin bin-focus"><img src="/chipi/assets/chipi-wave.webp?v=8413dbf1" width="320" height="320" alt="" loading="lazy"><b>Focus</b><span>Important and urgent: do it now.</span></p>
-      <p class="bin bin-plan"><img src="/chipi/assets/chipi-note.webp?v=35d8f8c4" width="320" height="320" alt="" loading="lazy"><b>Plan</b><span>Important, not urgent: plan it.</span></p>
-      <p class="bin bin-rush"><img src="/chipi/assets/chipi-urgent.webp?v=e318305a" width="320" height="320" alt="" loading="lazy"><b>Rush</b><span>Urgent, not important: get it over with.</span></p>
-      <p class="bin bin-calm"><img src="/chipi/assets/chipi-sleepy.webp?v=00c9bd3a" width="320" height="320" alt="" loading="lazy"><b>Calm</b><span>Neither: is it needed?</span></p>
+<section class="sorter" aria-labelledby="sorter-h">
+  <form class="wrap sort-box">
+    <div class="sort-ask">
+      <h2 id="sorter-h">Where does it go?</h2>
+      <p>Two questions decide it. Is it important? Is it a rush? Chipi puts it in the right list, so you never have to rank forty things by hand.</p>
+      <p class="task"><i></i>Hand in physics homework</p>
+      <fieldset>
+        <legend class="sr">Try it: is this task important, a rush, both or neither?</legend>
+        <label class="tog tog-imp"><input type="checkbox" id="imp" checked><span>Important</span></label>
+        <label class="tog tog-urg"><input type="checkbox" id="urg" checked><span>Rush</span></label>
+      </fieldset>
+      <p><a href="/chipi/eisenhower-matrix">How the Eisenhower matrix works</a></p>
+    </div>
+    <div class="landing" role="status">
+      <p class="bin bin-focus"><img src="/chipi/assets/chipi-wave.webp?v=b694b8db" width="640" height="640" alt="" loading="lazy"><b>Focus</b><span>Important and a rush: do it now.</span></p>
+      <p class="bin bin-plan"><img src="/chipi/assets/chipi-note.webp?v=fbf983c4" width="640" height="640" alt="" loading="lazy"><b>Plan</b><span>Important, no rush: plan it.</span></p>
+      <p class="bin bin-rush"><img src="/chipi/assets/chipi-urgent.webp?v=1ced15b1" width="640" height="640" alt="" loading="lazy"><b>Rush</b><span>A rush, not important: get it over with.</span></p>
+      <p class="bin bin-calm"><img src="/chipi/assets/chipi-sleepy.webp?v=bdd167b4" width="640" height="640" alt="" loading="lazy"><b>Calm</b><span>Neither: is it needed?</span></p>
     </div>
   </form>
 </section>
 
-<section class="wrap split">
-  <div class="phone"><picture><source srcset="/chipi/assets/plan-en-dark.webp?v=4dd76726" media="(prefers-color-scheme: dark)"><img src="/chipi/assets/plan-en-light.webp?v=cfbb091b" width="640" height="1326" loading="lazy" decoding="async" alt="The Plan screen with tasks grouped under Plan and Rush"></picture></div>
+<section class="wrap five">
+  <div class="five-phones">
+    <div class="phone"><picture><source srcset="/chipi/assets/focus-en-dark.webp?v=9df42247" media="(prefers-color-scheme: dark)"><img src="/chipi/assets/focus-en-light.webp?v=46efc0ba" width="640" height="1326" loading="lazy" decoding="async" alt="The Focus screen: Chipi on a farm road above four tasks and one empty slot"></picture></div>
+    <div class="phone"><picture><source srcset="/chipi/assets/plan-en-dark.webp?v=4dd76726" media="(prefers-color-scheme: dark)"><img src="/chipi/assets/plan-en-light.webp?v=cfbb091b" width="640" height="1326" loading="lazy" decoding="async" alt="The Plan screen with tasks grouped under Plan and Rush"></picture></div>
+  </div>
   <div>
     <h2>Five slots for now, a place for everything else</h2>
-    <p>Focus holds five tasks. Finish one and the next in line moves up. Nothing resets at midnight, so what you did not finish is still there in the morning.</p>
-    <p>The other tasks wait in Plan, Rush and Calm. Give them a day, swipe one into Focus when you are ready, or leave them alone. They will not shout at you.</p>
+    <p>Focus holds five tasks. A sixth waits in Next Up and moves in when you finish one. Nothing resets at midnight, so what you did not finish is still there in the morning.</p>
+    <p>Everything else sits in Plan, Rush and Calm. Give a task a day, swipe it into Focus when you are ready, or leave it where it is.</p>
   </div>
 </section>
 
 <section class="wrap pair">
   <div class="card card-mint">
     <h2>Chipi asks about old tasks</h2>
-    <p>A task that has been waiting for days comes back with one question: still want this? Keep it, change it or delete it. Every time you keep it, Chipi waits longer before asking again.</p>
+    <p>A task that has been waiting for days comes back with one question: still want this? Keep it, change it or delete it. Keep the same task a few times and Chipi asks less often.</p>
     <div class="phone phone-cut"><picture><source srcset="/chipi/assets/reflect-en-dark.webp?v=9c507f9a" media="(prefers-color-scheme: dark)"><img src="/chipi/assets/reflect-en-light.webp?v=c53d1069" width="640" height="1326" loading="lazy" decoding="async" alt="The Reflect screen: Chipi asks whether to keep the task Update portfolio"></picture></div>
   </div>
   <div class="card card-amber">
@@ -111,26 +132,28 @@
   </div>
 </section>
 
-
-<section class="wrap split split-flip">
-  <div class="phone"><picture><source srcset="/chipi/assets/calendar-en-dark.webp?v=951d3dd0" media="(prefers-color-scheme: dark)"><img src="/chipi/assets/calendar-en-light.webp?v=2ed288f3" width="640" height="1326" loading="lazy" decoding="async" alt="The month calendar with tasks and events on each day"></picture></div>
-  <div>
-    <h2>What else is in there</h2>
+<section class="inside" aria-labelledby="inside-h">
+  <div class="wrap">
+    <h2 id="inside-h">What else is in there</h2>
+    <div class="phone"><picture><source srcset="/chipi/assets/calendar-en-dark.webp?v=951d3dd0" media="(prefers-color-scheme: dark)"><img src="/chipi/assets/calendar-en-light.webp?v=2ed288f3" width="640" height="1326" loading="lazy" decoding="async" alt="The month calendar with tasks and events on each day"></picture></div>
     <dl class="more">
-      <dt>Calendar</dt><dd>Tasks and events in one month view. The phone app can also show the calendar you already use, and never changes it.</dd>
-      <dt>Tags</dt><dd>No folders. Tag a task School or Health, then open the tag to see everything under it.</dd>
-      <dt>Repeats and reminders</dt><dd>Daily, weekly, monthly or your own pattern, with more than one reminder if you need it.</dd>
-      <dt>Capsule mode</dt><dd>Exam week? Choose the dates and the tags that matter. The rest steps back, and urgent tasks still get through.</dd>
-      <dt>I did some</dt><dd>Did half of a big task? Say so. The part counts as done and the rest stays on your list.</dd>
-      <dt>Widgets</dt><dd>Your next tasks on the home screen of your phone.</dd>
+      <div><svg class="ico ico-plan" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="3"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/></svg><dt>Calendar</dt><dd>Tasks and events in one month view. Chipi can also show your phone's own calendar. It only reads it.</dd></div>
+      <div><svg class="ico ico-calm" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4H5.5A1.5 1.5 0 0 0 4 5.5V11l8.6 8.6a1.6 1.6 0 0 0 2.3 0l4.7-4.7a1.6 1.6 0 0 0 0-2.3z"/><path d="M8.5 8.5h.01"/></svg><dt>Tags</dt><dd>No folders. Tag a task School or Health, then open the tag to see everything under it.</dd></div>
+      <div><svg class="ico ico-rush" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10a6 6 0 0 1 12 0c0 5 2 6 2 6.5H4c0-.5 2-1.5 2-6.5zM10 20a2.3 2.3 0 0 0 4 0"/></svg><dt>Repeats and reminders</dt><dd>Daily, weekly, monthly or your own pattern, with more than one reminder if you need it.</dd></div>
+      <div><svg class="ico ico-focus" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="8" width="19" height="8.5" rx="4.25"/><path d="M12 8v8.5"/></svg><dt>Capsule mode</dt><dd>Exam week? Choose the dates and the tags that matter. The rest steps back, and rush tasks still get through.</dd></div>
+      <div><svg class="ico ico-plan" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M12 8l6.5-2.300M12 13l8.300-1.200M12 18l6.500-1.500"/></svg><dt>I did some</dt><dd>Did half of a big task? Say so. The part counts as done and the rest stays on your list.</dd></div>
+      <div><svg class="ico ico-calm" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13.500" y="4" width="6.500" height="7" rx="2"/><rect x="4" y="13.500" width="16" height="6.500" rx="2"/></svg><dt>Widgets</dt><dd>Your next tasks on the home screen of your phone.</dd></div>
     </dl>
   </div>
 </section>
 
 <section class="road" aria-labelledby="road-h">
-  <div class="wrap">
-    <h2 id="road-h">Every finished task is one step</h2>
-    <p>Chipi walks while you work. After 120 tasks the farm turns into a forest, then a beach, and in the end you are in space. There is no streak to lose. Take a week off and Chipi naps until you come back.</p>
+  <div class="wrap road-text">
+    <div>
+      <h2 id="road-h">Take a week off. Chipi will wait.</h2>
+      <p>Every task you finish is one step on Chipi's road, and every 120 steps bring a new place: forest, beach, all the way to space. There is no streak to lose. If you take a break, Chipi naps until you finish the next one.</p>
+    </div>
+    <img src="/chipi/assets/chipi-sleepy.webp?v=bdd167b4" width="640" height="640" alt="" loading="lazy">
   </div>
   <ol class="worlds" tabindex="0" aria-label="The six places on Chipi's road">
     <li><img src="/chipi/assets/world-farm.webp?v=81479b34" width="560" height="356" alt="Hay bales on a farm" loading="lazy"><span>Farm</span></li>
@@ -149,7 +172,7 @@
 <details><summary>Do I need an account?</summary><p>No. Choose “Continue as guest” and start. Your tasks then stay on that device only. Make an account later if you want them on a second device.</p></details>
 <details><summary>Which devices does it run on?</summary><p>The iPhone app comes first, Android after that.</p></details>
 <details><summary>Does it work without internet?</summary><p>Yes. What you add offline is saved on your device. If you have an account, it syncs when you are back online.</p></details>
-<details><summary>Is this an Eisenhower matrix app?</summary><p>It works like one without the grid. You mark a task as important, urgent, both or neither, and it lands in Focus, Plan, Rush or Calm.</p></details>
+<details><summary>Is this an Eisenhower matrix app?</summary><p>It works like one without the grid. You mark a task Important, Rush, both or neither, and it lands in Focus, Plan, Rush or Calm.</p></details>
 <details><summary>Who is Chipi?</summary><p>Chipi is the chick who lives in the app. Chipi moves one step along the road for every task you finish, and now and then asks about tasks that have been waiting for a while.</p></details>
 <details><summary>Can I bring tasks from another app?</summary><p>You can import a CSV file, including one exported from Todoist. You can also export your tasks as CSV whenever you like.</p></details>
   </div>
@@ -165,7 +188,7 @@
       <source media="(max-width: 760px)" srcset="/chipi/assets/end-small.webp?v=bae8416e" width="780" height="669">
       <img class="land" src="/chipi/assets/end.webp?v=a7401d25" width="1920" height="560" alt="" loading="lazy">
     </picture>
-    <div class="walker" aria-hidden="true"><img src="/chipi/assets/chipi-celebrate.webp?v=df2d87e3" width="320" height="320" alt="" loading="lazy"></div>
+    <div class="walker" aria-hidden="true"><img src="/chipi/assets/chipi-wave.webp?v=b694b8db" width="640" height="640" alt="" loading="lazy"></div>
   </div>
 </section>
 
